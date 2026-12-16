@@ -1,0 +1,1 @@
+{"fields": [{"key": "first", "label": "开始日期", "widget": "text"}, {"key": "second", "label": "结束日期", "widget": "text"}], "results": [{"key": "result", "label": "相差天数"}], "submit": "计算天数", "title": "日期间隔"}

@@ -1,0 +1,1 @@
+{"calls": {}, "effects": "仅计算两个日期相差的天数，不读写文件或联网。", "entry": "main.py:run", "id": "public_date_interval", "profile": {"limits": "按公历计算，两个日期相同返回 0 天。", "purpose": "计算两个日期之间相差的自然日。", "verify": "输入 2024-02-28 和 2024-03-01，结果为 2 天。"}, "protocol": "sn.python/1", "version": "1.0.0"}
